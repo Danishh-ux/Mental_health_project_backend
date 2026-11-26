@@ -1,0 +1,44 @@
+{
+  "rows": 1250,
+  "test_size": 250,
+  "models": {
+    "logistic_regression": {
+      "test_accuracy": 0.824,
+      "test_f1": 0.8406,
+      "test_roc_auc": 0.8867,
+      "cv5_accuracy_mean": 0.8208,
+      "cv5_accuracy_std": 0.0176
+    },
+    "decision_tree": {
+      "test_accuracy": 0.712,
+      "test_f1": 0.7165,
+      "test_roc_auc": 0.7153,
+      "cv5_accuracy_mean": 0.7464,
+      "cv5_accuracy_std": 0.0345
+    },
+    "random_forest": {
+      "test_accuracy": 0.828,
+      "test_f1": 0.8413,
+      "test_roc_auc": 0.8996,
+      "cv5_accuracy_mean": 0.82,
+      "cv5_accuracy_std": 0.0237
+    }
+  },
+  "deployed": "random_forest",
+  "feature_importance": {
+    "work_interfere_ordered": 0.3922,
+    "Age": 0.1399,
+    "family_history_num": 0.0713,
+    "no_employees_num": 0.0708,
+    "care_options_numeric": 0.0696,
+    "leave_ordered": 0.06,
+    "phys_health_consequence_num": 0.0323,
+    "gender_numeric": 0.0322,
+    "us_resident": 0.0289,
+    "benefits_num": 0.0273,
+    "anonymity_num": 0.0244,
+    "wellness_program_num": 0.0174,
+    "seek_help_num": 0.0174,
+    "self_employed_num": 0.0164
+  }
+}
